@@ -1,2 +1,2 @@
 # First-Line-of-Code
-My first website
+This page summarizes what i aspire to become and preach!
